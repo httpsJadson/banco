@@ -1,0 +1,9 @@
+# Arquivos compilados
+out/
+build/
+*.class
+
+# Arquivos do IntelliJ IDEA
+.idea/
+*.iml
+*.iws
